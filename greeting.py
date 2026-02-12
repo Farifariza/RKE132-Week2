@@ -9,8 +9,8 @@ Kui kasutaja sisestab midagi muud, väljasta: „Tere tulemast, [Perekonnanimi]!
 #Salvesta vastus muutujasse perekonnanimi
 #Küsi kasutajalt ta sugu "(m/n)"
 #Salvesta vastus muutujasse gender
-#Kui gender on võrdne "m", siis väljasta ekraanile:" Tere,härra {perekonnanimi}".
-#Muidu kui gender on võrdne "n", siis väljasta ekraanile "Tere, proua {perekonnanimi}".
+#Kui sugu on võrdne "m", siis väljasta ekraanile:" Tere,härra {perekonnanimi}".
+#Muidu kui sugu on võrdne "n", siis väljasta ekraanile "Tere, proua {perekonnanimi}".
 #Muidu (kui sisestus ei olnud õige), siis välja ekraanile: "Tere tulemast,", {perekonnanimi} + "! (sugu ei olegi tähtis),")
 #Lõpp
 
